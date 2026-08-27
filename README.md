@@ -1,16 +1,27 @@
-# React + Vite
+# React Todo App (AI-Assisted Build)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple Todo app built with React + Vite, developed using GitHub Copilot Chat as a development assistant.
 
-Currently, two official plugins are available:
+## Features
+- Add todos with a category (Work / Personal / Shopping)
+- Mark todos complete/incomplete
+- Delete todos
+- Filter todos by category
+- Todos persist across page refreshes (localStorage)
+- Fully keyboard-accessible (Enter key submits the form)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech stack
+- React + Vite
+- Plain CSS
+- GitHub Copilot Chat (VS Code)
 
-## React Compiler
+## Documentation
+- See [PROMPTS.md](./PROMPTS.md) for the prompts used during development
+- See [AI_ASSISTANCE.md](./AI_ASSISTANCE.md) for a reflection on how AI helped and what manual fixes were made
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Running locally
+\`\`\`
+npm install
+npm run dev
+\`\`\`
+Then open http://localhost:5173/
